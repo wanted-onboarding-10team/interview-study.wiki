@@ -1,5 +1,5 @@
-## 4/7
-<details>
+
+
 <summary style="Font-Weight:300">발표내용</summary>
 <div markdown="1">
   
@@ -44,4 +44,3 @@ Virtual DOM을 사용함으로써 DOM의 update부분을 일괄로 처리해서 
 ![Untitled](https://file.notion.so/f/s/03e8a24f-ddbe-42a1-b210-5abcbc42ce36/Untitled.png?id=2083bcea-931c-4a13-ac0f-2983aaa80db7&table=block&spaceId=6ba9b2db-2e21-46dd-abb4-8dec692bc063&expirationTimestamp=1680957143737&signature=UoT10DUhx3h2zAw9UsOtjiSe9UCt_Wnqd3Esi46DTNI&downloadName=Untitled.png)
 </pre>
 </div>
-</details>
