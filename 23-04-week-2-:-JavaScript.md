@@ -3,9 +3,8 @@
 > 스터디 날짜: 4월 14일 (금)
 > 
 
-[[@Seo0H](https://github.com/Seo0H)](https://github.com/Seo0H) : **[[Event Loop](https://www.notion.so/Event-Loop-4cb0664c2f024887b868b362684718ca)](https://www.notion.so/Event-Loop-4cb0664c2f024887b868b362684718ca)**
-
-[[@Ryong](https://github.com/Ryong-E)](https://github.com/Ryong-E) : [[프로토타입, 상속개념을 자바스크립트에서 어떻게 구현하는지](https://www.notion.so/0381e6325f984e67a2b7caf384447c9b)](https://www.notion.so/0381e6325f984e67a2b7caf384447c9b)
+[@Seo0H](https://github.com/Seo0H) : [Event Loop](https://www.notion.so/Event-Loop-4cb0664c2f024887b868b362684718ca) <br/>
+[@Ryong](https://github.com/Ryong-E): [프로토타입, 상속개념을 자바스크립트에서 어떻게 구현하는지](https://www.notion.so/0381e6325f984e67a2b7caf384447c9b)
 
 ## Event Loop
 
