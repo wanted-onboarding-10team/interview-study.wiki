@@ -12,21 +12,20 @@ JavaScript의 Event Loop는 싱글 스레드로 작동하는 자바스크립트�
 
 ### Event Loop의 구성요소
 
-**Call Stack** (호출 스택)
+- **Call Stack** (호출 스택)
 
-**Memory Heap** (메모리 힙 또는 힙)
+- **Memory Heap** (메모리 힙 또는 힙)
 
-**Web API(브라우저 환경)** 
+- **Web API(브라우저 환경)**
 
-**Queue**
+- **Queue**
 
 처리할 메시지의 대기열.  각각의 메시지는 메시지를 처리하기 위한 함수가 연결되어 있습니다.
 
 - **Render Queue**
 - **[Task Queue](https://html.spec.whatwg.org/multipage/webappapis.html#task-queue)**
 - **[Microtask Queue](https://html.spec.whatwg.org/multipage/webappapis.html#microtask-queue)**
-
-**[Event Loop](https://ko.javascript.info/event-loop)]** 
+- **[Event Loop](https://ko.javascript.info/event-loop)** 
 
 ## Prototype
 
