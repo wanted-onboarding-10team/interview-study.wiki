@@ -23,10 +23,10 @@ JavaScript의 Event Loop는 싱글 스레드로 작동하는 자바스크립트�
 처리할 메시지의 대기열.  각각의 메시지는 메시지를 처리하기 위한 함수가 연결되어 있습니다.
 
 - **Render Queue**
-- **[[Task Queue](https://html.spec.whatwg.org/multipage/webappapis.html#task-queue)](https://html.spec.whatwg.org/multipage/webappapis.html#task-queue):**
-- **[[Microtask Queue](https://html.spec.whatwg.org/multipage/webappapis.html#microtask-queue)](https://html.spec.whatwg.org/multipage/webappapis.html#microtask-queue)**
+- **[Task Queue](https://html.spec.whatwg.org/multipage/webappapis.html#task-queue)**
+- **[Microtask Queue](https://html.spec.whatwg.org/multipage/webappapis.html#microtask-queue)**
 
-**[[Event Loop](https://ko.javascript.info/event-loop)](https://ko.javascript.info/event-loop)** 
+**[Event Loop](https://ko.javascript.info/event-loop)]** 
 
 ## Prototype
 
@@ -39,16 +39,10 @@ JavaScript의 Event Loop는 싱글 스레드로 작동하는 자바스크립트�
 
 ## 출처
 
-[https://www.youtube.com/watch?v=8aGhZQkoFbQ&t=250s](https://www.youtube.com/watch?v=8aGhZQkoFbQ&t=250s)
-
-[https://www.youtube.com/watch?v=cCOL7MC4Pl0&t=773s](https://www.youtube.com/watch?v=cCOL7MC4Pl0&t=773s)
-
-[https://lightmap.dev/how-does-javascript-even-work-1#heading-javascript-and-the-single-thread](https://lightmap.dev/how-does-javascript-even-work-1#heading-javascript-and-the-single-thread)
-
-[[https://medium.com/sjk5766/javascript-비동기-핵심-event-loop-정리-422eb29231a8](https://medium.com/sjk5766/javascript-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%95%B5%EC%8B%AC-event-loop-%EC%A0%95%EB%A6%AC-422eb29231a8)](https://medium.com/sjk5766/javascript-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%95%B5%EC%8B%AC-event-loop-%EC%A0%95%EB%A6%AC-422eb29231a8)
-
-[https://html.spec.whatwg.org/multipage/webappapis.html#event-loops](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops)
-[https://ko.javascript.info/event-loop#ref-409](https://ko.javascript.info/event-loop#ref-409)
-[https://chanmi-lee.github.io/articles/2020-06/JavaScript-Visualized-Event-Loop](https://chanmi-lee.github.io/articles/2020-06/JavaScript-Visualized-Event-Loop)
-
+https://www.youtube.com/watch?v=8aGhZQkoFbQ&t=250s <br/>
+https://www.youtube.com/watch?v=cCOL7MC4Pl0&t=773s <br/>
+https://lightmap.dev/how-does-javascript-even-work-1#heading-javascript-and-the-single-thread <br/>
+https://medium.com/sjk5766/javascript-비동기-핵심-event-loop-정리-422eb29231a8 <br/>
+https://html.spec.whatwg.org/multipage/webappapis.html#event-loops <br/>
+https://chanmi-lee.github.io/articles/2020-06/JavaScript-Visualized-Event-Loop <br/>
 deep dive 모던 자바스크립트
