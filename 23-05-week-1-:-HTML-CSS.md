@@ -4,12 +4,44 @@
 > 
 
 [@Seo0H](https://github.com/Seo0H) : [CSS Midea Query](https://www.notion.so/seo0h/CSS-Midea-Query-8ec09b6271144c71a94baf2e6f020f18?pvs=4) <br/>
-[@Ryong](https://github.com/Ryong-E): [TCP/IP](https://www.notion.so/2e17f614273a4b90b0df5c1d11ac6bb6) <br/>
-[@Sion](https://github.com/yoosion030): [CORS](https://www.notion.so/Cross-Origin-Resource-Sharing-CORS-748761dc14d041f781122d12b46bf2b2) <br/>
-[@Saemi](https://github.com/shinpanda) : [Virtual DOM](https://www.notion.so/2075009d4cbd4e5cb1f9825daddf45cc) <br/>
+[@Saemi](https://github.com/shinpanda) : [CSS 애니메이션과 JS 애니메이션에 대해 설명해주세요.](https://www.notion.so/seo0h/CSS-JS-6bb9e75e47eb4a5984da441b36b41288?pvs=4) <br/>
 
 
+**CSS 애니메이션과 JS 애니메이션**
 
+- 애니메이션 효과를 부여할 때 CSS는 `transition`/ `animation` 속성, JS는 `setInterval()` / `requestAnimationFrame()`을 사용해서 효과를 줄 수 있습니다.
+- CSS 애니메이션은 간단한 애니메이션을 수행하는 데 직관적인 표현이 가능합니다. JS보다 부드러운 애니메이션 효과를 처리할 수 있습니다. 메인 쓰레드가 아닌 별도의 컴포지터 쓰레드에서 그려지기 때문에 메인 쓰레드에서 작업하는 JS 보다 효율적입니다.
+- 반면, 자바스크립트 애니메이션은 CSS로 처리하기 훨씬 복잡하고 무거운 애니메이션을 처리할 때, 사용합니다. 외부 라이브러리들로 하여금 성능 좋은 애니메이션을 구현할 수 있고, 브라우저 호환성이 좋아, 크로스 브라우징 측면에서 JS 애니메이션을 사용할 수도 있습니다.
+
+---
+
+### CSS Midea Query
+
+- **CSS 미디어쿼리는 무엇인가요?**
+    
+    미디어 종류(화면 크기, 장치 종류 등)에 따라 스타일을 다르게 적용할 수 있는 기능입니다.
+    
+- **사용하는 이유는 무엇인가요?**
+    
+    반응형 웹 디자인을 구현할 수 있어서, 하나의 웹 페이지에서 모바일, 태블릿, 데스크탑 등 각각 다른 디바이스에 대응하여 최적화된 레이아웃을 제공할 수 있습니다.
+    
+- **미디어쿼리를 작성할 때 주로 사용하는 단위는 무엇인가요?**
+    
+    주로 사용하는 단위는 px, em, rem 등이 있습니다. 그 중에서도 em과 rem은 상대적인 단위로, 미디어쿼리에서 다루기에 적합한 단위입니다.
+    
+
+### 모바일 퍼스트 - 데스크톱 퍼스트
+
+반응형 웹에서는 두가지 CSS 작성 방법을 적용할 수 있습니다.
+
+- **데스크톱 퍼스트
+`min-width`** 사용
+데스크톱같이 뷰포트가 큰 디바이스를 기준으로 작성 후 축소하며 분기점을 추가하는 방식
+- **모바일 퍼스트
+`max-width`** 사용
+모바일같이 뷰포트가 작은 디바이스를 기준으로 작성 후 확대하며 분기점을 추가하는 방식
+
+⇒ MDN에 의하면 **모바일 퍼스트 방식이 선호되는 추세**라고 합니다.
 
 
 
