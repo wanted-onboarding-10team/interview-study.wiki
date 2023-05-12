@@ -1,6 +1,6 @@
 ## 발표 내용
 
-> 스터디 날짜: 5월 5일 (금)
+> 스터디 날짜: 5월 12일 (금)
 > 
 
 [@Seo0H](https://github.com/Seo0H) : [CSS Midea Query](https://www.notion.so/seo0h/CSS-Midea-Query-8ec09b6271144c71a94baf2e6f020f18?pvs=4) <br/>
