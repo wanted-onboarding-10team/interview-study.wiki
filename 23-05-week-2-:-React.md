@@ -4,7 +4,7 @@
 > 
 
 [@Sion](https://github.com/yoosion030) : [고차 컴포넌트(HOC)](https://thankful-weight-eea.notion.site/HOC-ab5891ac2fdf40de9e5103569b24acbd) <br/>
-[@Saemi](https://github.com/skdoqj) : [제어 컴포넌트 비제어 컴포넌트](https://thankful-weight-eea.notion.site/d64846dea0c041809985c65982713881) <br/>
+[@Suwan](https://github.com/skdoqj) : [제어 컴포넌트 비제어 컴포넌트](https://thankful-weight-eea.notion.site/d64846dea0c041809985c65982713881) <br/>
 ### 고차 컴포넌트
 
 고차 컴포넌트(HOC, Higher Order Component)는 컴포넌트 로직을 재사용하기 위한 React의 고급 기술입니다. React API가 아니며, React의 구성적 특성에서 나오는 패턴입니다.
