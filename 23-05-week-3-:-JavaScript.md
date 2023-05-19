@@ -12,7 +12,7 @@
 
 #### 자바스크립트에서의 Promise
 
-> 🔔 Promise 는 JS만의 개념이 아닌 컴퓨터 과학의 Future / Promise 추상화를 기반으로 구현 된 것입니다. <br />
+> 🔔 Promise 는 컴퓨터 과학의 Future / Promise 추상화를 기반으로 구현 된 것입니다. <br />
 > 넓은 의미에서 Future / Promise는 미래 또는 약속을 사용할 수 있는 값으로 생각하는 것입니다. <br />
 
 > JS의 Promises 사양 (Promises/A+, 2013)은 단일 인터페이스만 정의하고, promise를 완료하거나 수행하는 세부 사항은 사양을 구현하는 사람에게 맡기고 있다는 것 정도 알고 있으면 좋을 것 같습니다.
