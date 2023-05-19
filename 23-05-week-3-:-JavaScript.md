@@ -5,6 +5,7 @@
 
 [@seo0h](https://github.com/yoosion030) : [Promise](https://seo0h.notion.site/Promise-e77fc915ccb9419ba97deaba3e97a95f) <br/>
 [@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
+[@shinpanda](https://github.com/shinpanda) : [디바운스와 쓰로틀링이란?](https://www.notion.so/shinpanda/96f5f53b75d54a31b3cef62affc0a5b7?pvs=4)
 
 ---
 
@@ -92,3 +93,9 @@ isNaN() 함수는 인자로 받은 값이 숫자가 아니거나 NaN이면 true�
 * typeof undefined는 출력하면 undefined이다.
 * typeof null은 출력하면 object이다. 하지만 이는 여전히 원시 타입(primitive value)로, JavaScript에서는 구현 버그로 간주한다.
 * undefined == null은 true이다.
+
+---
+
+디바운스와 쓰로틀링은 짧은 시간 내에 같은 함수가 호출되는 현상을 방지하는 기법이다.
+디바운스 : 여러 번 같은 함수를 호출할 때 가장 마지막의 함수를 실행
+쓰로틀링 : 마지막 이벤트가 발생한 후부터 특정 시간동안 함수를 호출하지 않게 한다.
