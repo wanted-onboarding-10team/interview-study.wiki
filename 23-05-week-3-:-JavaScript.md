@@ -1,6 +1,6 @@
 ## 발표 내용
 
-> 스터디 날짜: 5월 12일 (금)
+> 스터디 날짜: 5월 19일 (금)
 > 
 
 [@seo0h](https://github.com/yoosion030) : [Promise](https://seo0h.notion.site/Promise-e77fc915ccb9419ba97deaba3e97a95f) <br/>
