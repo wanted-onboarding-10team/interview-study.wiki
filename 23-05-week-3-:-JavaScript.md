@@ -67,20 +67,20 @@ Promise는 이런 문제 해결을 위한 대리자로써 비동기 메서드를
 이행이나 거부될 때, 프로미스의 `then` 메서드에 의해 대기열(큐)에 추가된 처리기들이 호출됩니다.
 
 ---
-## null, undefined, undeclared의 차이점 +NaN
+### null, undefined, undeclared의 차이점 +NaN
 
-### undefined
+#### undefined
 변수를 선언하고 값을 할당하지 않은 상태
-### null 
+#### null 
 변수를 선언하고 빈 값을 할당한 상테(빈 객체)
 의도적으로 비어있음을 표현한다
-### undeclared
+#### undeclared
 변수 자체가 선언조차 되어있지 않은 상태
 
 typeof 결과로는 "undefined"를 뱉는다.
 브라우저가 오류 처리를 하지 않도록 한다.
 
-### NaN
+#### NaN
 "Not-a-Number"의 약어이다.
 표현 불가능한 수치형 결과를 나타내는 값이며,
 이 속성은 값이 유효한 숫자가 아니라는 것을 나타낸다.
@@ -88,7 +88,7 @@ typeof 결과로는 "undefined"를 뱉는다.
 * isNaN() 함수란?
 isNaN() 함수는 인자로 받은 값이 숫자가 아니거나 NaN이면 true를 리턴한다.
 
-### 추가정보
+#### 추가정보
 * typeof undefined는 출력하면 undefined이다.
 * typeof null은 출력하면 object이다. 하지만 이는 여전히 원시 타입(primitive value)로, JavaScript에서는 구현 버그로 간주한다.
 * undefined == null은 true이다.
