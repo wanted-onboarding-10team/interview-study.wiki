@@ -1,1 +1,64 @@
-.
+## 발표 내용
+
+> 스터디 날짜: 5월 12일 (금)
+> 
+
+[@seo0h](https://github.com/yoosion030) : [Promise](https://seo0h.notion.site/Promise-e77fc915ccb9419ba97deaba3e97a95f) <br/>
+[@Suwan](https://github.com/skdoqj) : [제어 컴포넌트 비제어 컴포넌트](https://thankful-weight-eea.notion.site/d64846dea0c041809985c65982713881) <br/>
+
+---
+
+### Promise
+
+#### 자바스크립트에서의 Promise
+
+> 🔔 Promise 는 JS만의 개념이 아닌 컴퓨터 과학의 Future / Promise 추상화를 기반으로 구현 된 것입니다. <br />
+> 넓은 의미에서 Future / Promise는 미래 또는 약속을 사용할 수 있는 값으로 생각하는 것입니다. <br />
+
+> JS의 Promises 사양 (Promises/A+, 2013)은 단일 인터페이스만 정의하고, promise를 완료하거나 수행하는 세부 사항은 사양을 구현하는 사람에게 맡기고 있다는 것 정도 알고 있으면 좋을 것 같습니다.
+
+#### Promise의 등장 이유 : 콜백 지옥
+콜백이란, 나중에 호출할 함수를 의미합니다. 역시 비동기 작업을 처리하기 위해 사용되는 함수로써 일반적으로 다른 함수에 인자로 전달되어 특정 조건이 충족되거나, 비동기 작업이 완료된 이후 호출되는 함수를 의미합니다.
+```
+
+loadScript('1.js', function(error, script) {
+
+  if (error) {
+    handleError(error);
+  } else {
+    // ...
+    loadScript('2.js', function(error, script) {
+      if (error) {
+        handleError(error);
+      } else {
+        // ...
+        loadScript('3.js', function(error, script) {
+          if (error) {
+            handleError(error);
+          } else {
+            // 모든 스크립트가 로딩된 후, 실행 흐름이 이어집니다. (*)
+          }
+        });
+
+      }
+    })
+  }
+});
+```
+
+이는 위와 같은 ‘콜백 지옥(callback hell)’ 혹은 '멸망의 피라미드(pyramid of doom)'가 만들어지게 됩니다. 이런 코드는 깊은 중첩을 가지고 있어 가독성이 매우 좋지 않습니다.
+
+Promise는 이런 문제 해결을 위한 대리자로써 비동기 메서드를 마치 동기 메서드처럼 다룰 수 있게 해줍니다. 다만 최종 결과를 반환하는 것이 아닌 미래의 ‘약속’ 을 반환합니다.
+
+#### Promise의 상태
+
+`Promise`는 다음 중 하나의 상태를 가집니다.
+
+- **대기(*pending)***: 이행하지도, 거부하지도 않은 초기 상태.
+- **이행(*fulfilled)***: 연산이 성공적으로 완료됨.
+- **거부(*rejected)***: 연산이 실패함.
+
+이행이나 거부될 때, 프로미스의 `then` 메서드에 의해 대기열(큐)에 추가된 처리기들이 호출됩니다.
+
+---
+
