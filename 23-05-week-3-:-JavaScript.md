@@ -4,7 +4,7 @@
 > 
 
 [@seo0h](https://github.com/yoosion030) : [Promise](https://seo0h.notion.site/Promise-e77fc915ccb9419ba97deaba3e97a95f) <br/>
-[@Suwan](https://github.com/skdoqj) : [제어 컴포넌트 비제어 컴포넌트](https://thankful-weight-eea.notion.site/d64846dea0c041809985c65982713881) <br/>
+[@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
 
 ---
 
@@ -68,3 +68,26 @@ Promise는 이런 문제 해결을 위한 대리자로써 비동기 메서드를
 
 ---
 
+### undefined
+변수를 선언하고 값을 할당하지 않은 상태
+### null 
+변수를 선언하고 빈 값을 할당한 상테(빈 객체)
+의도적으로 비어있음을 표현한다
+### undeclared
+변수 자체가 선언조차 되어있지 않은 상태
+
+typeof 결과로는 "undefined"를 뱉는다.
+브라우저가 오류 처리를 하지 않도록 한다.
+
+### NaN
+"Not-a-Number"의 약어이다.
+표현 불가능한 수치형 결과를 나타내는 값이며,
+이 속성은 값이 유효한 숫자가 아니라는 것을 나타낸다.
+
+* isNaN() 함수란?
+isNaN() 함수는 인자로 받은 값이 숫자가 아니거나 NaN이면 true를 리턴한다.
+
+### 추가정보
+typeof undefined는 출력하면 undefined이다.
+typeof null은 출력하면 object이다. 하지만 이는 여전히 원시 타입(primitive value)로, JavaScript에서는 구현 버그로 간주한다.
+undefined == null은 true이다.
