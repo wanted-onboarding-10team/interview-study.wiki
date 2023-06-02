@@ -1,0 +1,26 @@
+.## 발표 내용
+
+> 스터디 날짜: 6월 2일 (금)
+> 
+
+[@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
+[@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
+[@shinpanda](https://github.com/shinpanda) : [디바운스와 쓰로틀링이란?](https://www.notion.so/shinpanda/96f5f53b75d54a31b3cef62affc0a5b7?pvs=4)
+
+---
+
+## HTTP / HTTPS
+
+### HTTP 프로토콜이란?
+HTTP는 데이터를 주고받기 위한 프로토콜이며, 서버-클라이언트 모델을 따릅니다. 비연결성, 무상태성 이라는 특징을 가져 쿠키와 세션과 같은 상태 정보 유지 기술이 등장하게 되었습니다.
+
+### HTTP와 HTTPS의 차이점은?
+이 둘의 차이점은 보안입니다. HTTP는 데이터를 평문으로 전달하는 반면 HTTPS 는 데이터를 암호화하여 전송합니다. SSL또는 TLS 프로토콜을 사용하여 데이터를 암호화합니다.
+
+### 쿠키(Cookie)와 세션(Session)의 차이점에 대해 말해주세요.
+둘 다 웹 애플리케이션에서 사용자 상태를 유지하고 관리하는 데 사용되는 메커니즘입니다.
+쿠키는 클라이언트에 저장되고 클라이언트의 요청과 응답에 포함되며, 작은 양의 데이터를 저장하는 데 사용됩니다. 세션은 서버에 저장되고 세션 식별자를 클라이언트에 전달하여 사용자 상태를 관리하고 중요한 데이터를 안전하게 저장하는 데 사용됩니다.
+
+### GET 과 POST 메소드의 차이점에 대해 알려주세요.
+GET과 POST는 둘 다 **`<form>`** 태그의 **`method`** 속성으로 사용할 수 있지만, 가장 큰 차이점은 데이터의 전송 방식입니다.
+GET은 데이터를 URL의 일부로 전송하며, POST는 HTTP 요청의 본문(body)에 데이터를 담아 전송합니다. 이로 인해 GET은 URL에 데이터가 노출되어 브라우저 기록에 남을 수 있으며, 북마크로 저장할 수도 있습니다. 이러한 특징으로 인해 GET은 POST보다 상대적으로 보안에 취약할 수 있습니다.
