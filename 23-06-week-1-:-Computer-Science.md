@@ -1,11 +1,12 @@
-.## 발표 내용
+## 발표 내용
 
 > 스터디 날짜: 6월 2일 (금)
 > 
 
 [@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
 [@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
-[@shinpanda](https://github.com/shinpanda) : [디바운스와 쓰로틀링이란?](https://www.notion.so/shinpanda/96f5f53b75d54a31b3cef62affc0a5b7?pvs=4)
+[@shinpanda](https://github.com/shinpanda) : [디바운스와 쓰로틀링이란?](https://www.notion.so/shinpanda/96f5f53b75d54a31b3cef62affc0a5b7?pvs=4) <br/>
+[@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)
 
 ---
 
@@ -24,3 +25,20 @@ HTTP는 데이터를 주고받기 위한 프로토콜이며, 서버-클라이언
 ### GET 과 POST 메소드의 차이점에 대해 알려주세요.
 GET과 POST는 둘 다 **`<form>`** 태그의 **`method`** 속성으로 사용할 수 있지만, 가장 큰 차이점은 데이터의 전송 방식입니다.
 GET은 데이터를 URL의 일부로 전송하며, POST는 HTTP 요청의 본문(body)에 데이터를 담아 전송합니다. 이로 인해 GET은 URL에 데이터가 노출되어 브라우저 기록에 남을 수 있으며, 북마크로 저장할 수도 있습니다. 이러한 특징으로 인해 GET은 POST보다 상대적으로 보안에 취약할 수 있습니다.
+
+---
+## List, Map, Set
+큰 특징으로 정리하자면 List는 순서가 존재하여 인덱스로 접근을 할 수 있고, 중복을 허용합니다.
+
+Map은 Key와 Value로 이루어진 데이터의 집합입니다. Key는 중복될 수 없습니다.
+
+Set은 중복되지 않은 데이터의 집합입니다.
+
+자료구조 | 중복 | 순서(인덱스 존재?) | 특징
+-- | -- | -- | --
+List | O | O | 가변적, 인덱스로 요소 접근 가능.
+Map | Key 중복 X, Value 중복 O | X | Key와 Value로 이루어진 집합.
+Set | X | X | 중복된 데이터를 허용하지 않음.
+
+
+
