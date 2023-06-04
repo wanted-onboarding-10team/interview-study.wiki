@@ -5,8 +5,8 @@
 
 [@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
 [@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
-[@shinpanda](https://github.com/shinpanda) : [디바운스와 쓰로틀링이란?](https://www.notion.so/shinpanda/96f5f53b75d54a31b3cef62affc0a5b7?pvs=4) <br/>
-[@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)
+[@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)<br/>
+[@shinpanda](https://github.com/shinpanda) : [브라우저 스토리지](https://www.notion.so/shinpanda/39586801769c485d9ad2e1df72decda7?pvs=4) 
 
 ---
 
@@ -40,5 +40,11 @@ List | O | O | 가변적, 인덱스로 요소 접근 가능.
 Map | Key 중복 X, Value 중복 O | X | Key와 Value로 이루어진 집합.
 Set | X | X | 중복된 데이터를 허용하지 않음.
 
-
-
+---
+## 브라우저 스토리지
+- 브라우저 스토로지에는 쿠키, 로컬 스토리지, 세션 스토리지, IndexedDB가 있습니다.
+- 쿠키, 로컬 스토리지, 세션 스토리지는 모두 문자열로 저장하는 키-값 저장소로, 
+로컬 스토리지나 세션 스토리지는 한 세션 내에서 서버로 보낼 필요 없는 정보 등을 저장할 때 사용하며,  
+로컬스토리지는 만료 시간이 없는 반면 세션 스토리지는 탭이나 창을 종료할 때, 만료됩니다.  
+쿠키는 모든 요청이 서버와 통신을 하며, 만료 시간이 있습니다. 만약 쿠키의 만료 시간이 지정되지 않았다면, 브라우저 세션이 끝날 때 만료됩니다. 
+IndexedDB는 대용량 데이터를 처리하거나 복잡한 작업에 사용하는 클라이언트 측 저장소로 키-값 뿐 아니라 객체도 저장을 할 수 있습니다.
