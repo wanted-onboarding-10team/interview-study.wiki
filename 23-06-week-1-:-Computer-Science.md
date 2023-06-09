@@ -2,12 +2,11 @@
 
 > 스터디 날짜: 6월 2일 (금)
 > 
-
 [@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
 [@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)<br/>
-[@shinpanda](https://github.com/shinpanda) : [브라우저 스토리지에 대해 설명해주세요](https://www.notion.so/shinpanda/39586801769c485d9ad2e1df72decda7?pvs=4) 
+[@shinpanda](https://github.com/shinpanda) : [브라우저 스토리지에 대해 설명해주세요](https://www.notion.so/shinpanda/39586801769c485d9ad2e1df72decda7?pvs=4) <br/>
 [@Suwan](https://github.com/skdoqj) : [라이브러리와 프레임워크의 차이](https://www.notion.so/7a25656708f84e65bc862e255cac9a60?pvs=4)<br/>
-[]()
+[CPU가 멀티태스킹 하는 방법 프로세스 / 스레드](https://www.notion.so/43dd945974ab40c390be0047e27f9725?pvs=4)<br/>
 ---
 
 ## HTTP / HTTPS
@@ -51,6 +50,7 @@ IndexedDB는 대용량 데이터를 처리하거나 복잡한 작업에 사용�
 
 ---
 ## 라이브러리와 프레임워크의 차이
+
 ### 프레임워크
 프레임워크는 소프트웨어의 구체적인 부분에 해당하는 설계와 구현을 재사용이 가능하게끔 상호 협력하는 클래스와 인터페이스의 집합
 
@@ -69,3 +69,16 @@ IndexedDB는 대용량 데이터를 처리하거나 복잡한 작업에 사용�
 하지만 리액트의 생태계는 프레임워크
 프레임워크의 기능을 구현하려면 여러가지 추가적인 라이브러리를 같이 사용해야한다.
 (react-router, react-redux, react-saga 등....)
+
+---
+## CPU가 멀티태스킹 하는 방법
+
+### 프로세스
+컴퓨터에서 실행되는 프로그램의 인스턴스
+각 프로세스는 독립적으로 메모리 공간, 파일, 네트워크 연결 등을 할당받아 작동한다.
+각각의 프로세스는 독립적으로 실행되기 때문에 다른 프로세스와는 메모리 등의 자원을 공유하기 위해 특별한 메커니즘이 필요하다.
+
+### 스레드
+프로세스 내에서 실행되는 작업 단위
+프로세스는 최소 1개의 스레드를 갖는다.
+각각의 스레드는 프로세스의 자원을 공유한다.
