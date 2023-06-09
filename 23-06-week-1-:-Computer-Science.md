@@ -4,10 +4,10 @@
 > 
 
 [@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
-[@Suwan](https://github.com/skdoqj) : [null, undefined, undeclared의 차이점 +NaN](https://www.notion.so/null-undefined-undeclared-NaN-33717d8c73d34e70870afe00eaf46d82?pvs=4) <br/>
 [@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)<br/>
 [@shinpanda](https://github.com/shinpanda) : [브라우저 스토리지에 대해 설명해주세요](https://www.notion.so/shinpanda/39586801769c485d9ad2e1df72decda7?pvs=4) 
-
+[@Suwan](https://github.com/skdoqj) : [라이브러리와 프레임워크의 차이](https://www.notion.so/7a25656708f84e65bc862e255cac9a60?pvs=4)<br/>
+[]()
 ---
 
 ## HTTP / HTTPS
@@ -48,3 +48,24 @@ Set | X | X | 중복된 데이터를 허용하지 않음.
 로컬스토리지는 만료 시간이 없는 반면 세션 스토리지는 탭이나 창을 종료할 때, 만료됩니다.  
 쿠키는 모든 요청이 서버와 통신을 하며, 만료 시간이 있습니다. 만약 쿠키의 만료 시간이 지정되지 않았다면, 브라우저 세션이 끝날 때 만료됩니다. 
 IndexedDB는 대용량 데이터를 처리하거나 복잡한 작업에 사용하는 클라이언트 측 저장소로 키-값 뿐 아니라 객체도 저장을 할 수 있습니다.
+
+---
+## 라이브러리와 프레임워크의 차이
+### 프레임워크
+프레임워크는 소프트웨어의 구체적인 부분에 해당하는 설계와 구현을 재사용이 가능하게끔 상호 협력하는 클래스와 인터페이스의 집합
+
+### 라이브러리
+재사용이 가능한 기능을 미리 구현해놓고 필요한 곳에서 호출하여 사용 가능하도록 만들어진 집합
+
+### 프레임워크VS라이브러리
+“제어 흐름”의 권한이 어디에 있는가
+프레임워크는 제어의 역전(IoC : Inversion of Control) 개념이 적용되어 있다. 즉, 프레임워크에게 제어의 흐름을 넘겨 개발자가 작성하는 코드에서 신경 써야 할 부분을 줄인다는 뜻이다.
+라이브러리를 사용하는 애플리케이션 코드는 애플리케이션 흐름을 직접 제어한다. 개발 시 필요한 기능이 있을 경우 능동적으로 라이브러리를 호출하여 사용하거나 기존에 구성된 함수나 코드를 가져다 써야 한다.
+
+라이브러리: 내가 코드를 컨트롤
+프레임워크: 규칙을 따라 코딩
+
+### React는 프레임워크가 아닌 라이브러리다!
+하지만 리액트의 생태계는 프레임워크
+프레임워크의 기능을 구현하려면 여러가지 추가적인 라이브러리를 같이 사용해야한다.
+(react-router, react-redux, react-saga 등....)
