@@ -1,12 +1,14 @@
 ## 발표 내용
 
 > 스터디 날짜: 6월 2일 (금)
-> 
+>
+ 
 [@seo0h](https://github.com/seo0h) : [HTTP/HTTPS](https://seo0h.notion.site/HTTP-HTTPS-65b539619b0244abb378e8fdf394d645) <br/>
 [@sion](https://github.com/yoosion030) : [List, Map, Set](https://www.notion.so/List-Map-Set-05c62e050f0141eaa736d6532a7e1ed7?pvs=4)<br/>
 [@shinpanda](https://github.com/shinpanda) : [브라우저 스토리지에 대해 설명해주세요](https://www.notion.so/shinpanda/39586801769c485d9ad2e1df72decda7?pvs=4) <br/>
 [@Suwan](https://github.com/skdoqj) : [라이브러리와 프레임워크의 차이](https://www.notion.so/7a25656708f84e65bc862e255cac9a60?pvs=4)<br/>
-[CPU가 멀티태스킹 하는 방법 프로세스 / 스레드](https://www.notion.so/43dd945974ab40c390be0047e27f9725?pvs=4)<br/>
+[CPU가 멀티태스킹 하는 방법 프로세스 / 스레드](https://www.notion.so/43dd945974ab40c390be0047e27f9725?pvs=4)
+
 ---
 
 ## HTTP / HTTPS
