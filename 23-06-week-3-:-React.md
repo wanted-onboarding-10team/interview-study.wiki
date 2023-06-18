@@ -5,6 +5,7 @@
 
 [@seo0h](https://github.com/seo0h) : [FLUX 아키택쳐](https://www.notion.so/seo0h/FLUX-f49fb77c9f794676a43ebdfdbe7055e2?pvs=4) <br/>
 [@Suwan](https://github.com/skdoqj) : [시맨틱 태그](https://www.notion.so/5a615bc6f1024638b5331bfd06241277?pvs=21) <br/>
+[@Ryong-E](https://github.com/Ryong-E) : [memo / useMemo](https://www.notion.so/memo-useMemo-279aa7f6da66442c927ddd931bf77da0?pvs=4)<br/>
 
 ---
 
