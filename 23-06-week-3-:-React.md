@@ -7,6 +7,8 @@
 [@Suwan](https://github.com/skdoqj) : [시맨틱 태그](https://www.notion.so/5a615bc6f1024638b5331bfd06241277?pvs=21) <br/>
 [@Ryong-E](https://github.com/Ryong-E) : [memo / useMemo](https://www.notion.so/memo-useMemo-279aa7f6da66442c927ddd931bf77da0?pvs=4)<br/>
 [@shinpanda](https://github.com/shinpanda) : [React Query를 사용하실 경우, 어떤 설정을 해야 캐싱을 할 수 있나요?](https://www.notion.so/shinpanda/React-Query-9d608643456b4184a819657f0cff5c01?pvs=4)
+
+
 ---
 
 ## FLUX 아키택쳐
