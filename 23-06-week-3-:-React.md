@@ -4,10 +4,10 @@
 
 
 [@seo0h](https://github.com/seo0h) : [FLUX 아키택쳐](https://www.notion.so/seo0h/FLUX-f49fb77c9f794676a43ebdfdbe7055e2?pvs=4) <br/>
-[@Suwan](https://github.com/skdoqj) : [시맨틱 태그](https://www.notion.so/5a615bc6f1024638b5331bfd06241277?pvs=21) <br/>
 [@Ryong-E](https://github.com/Ryong-E) : [memo / useMemo](https://www.notion.so/memo-useMemo-279aa7f6da66442c927ddd931bf77da0?pvs=4)<br/>
 [@shinpanda](https://github.com/shinpanda) : [React Query를 사용하실 경우, 어떤 설정을 해야 캐싱을 할 수 있나요?](https://www.notion.so/shinpanda/React-Query-9d608643456b4184a819657f0cff5c01?pvs=4)
 [@sion](https://www.notion.so/yoosion030/3e736fb1816c48d59fd65c7ede3a6445?pvs=4)
+[@Suwan](https://github.com/skdoqj) : [React의 Life Cycle API] <br/>(https://www.notion.so/React-Life-Cycle-API-663d6e80ca78430db014dd29013ff6b1?pvs=4)
 
 ---
 
@@ -75,3 +75,26 @@ npm과 yarn은 기본적으로 비슷한 목적을 가지고 있지만, 몇가�
 ### but . . .😭
 
 모든 측면에서 npm보다 yarn이 뛰어난 것 같지만 현재 2022년 9월 기준으로 yarn classic 업데이트가 멈췄습니다. 주요 이유로는 아마 yarn2(yarn berry)개발에 집중하고 있기 때문입니다. 따라서 새로운 프로젝트를 시작하거나 기존 프로젝트를 업그레이드 할 때에는 yarn classic은 지양하는 것이 좋을 것 같습니다. 그러나 기존에  yarn classic을 사용하고 있는 프로젝트라면 계속해서 yarn classic을 사용해도 문제 없이 유지할 수 있습니다.
+
+
+--- 
+## React의 Life Cycle API
+
+라이프 사이클은 컴포넌트가 실행되거나, 업데이트 또는 제거될 때 특정한 이벤트들을 호출하는 것입니다.
+이러한 리액트의 라이프 사이클은 클래스 컴포넌트에서만 사용할 수 있으며,함수 컴포넌트에서 사용하고 싶을 경우에는 리액트 훅인 `useEffect`를 이용하여 비슷하게 작업을 할 수가 있습니다.
+
+## 마운트 단계
+- constructor :컴포넌트 생성자 메서드
+- getDerivedStateFromProps :props로 받아온 것을 state에 동기화
+- render
+- componentDidMount :컴포넌트가 브라우저에 나타난 시점의 행동
+
+## 업데이트 단계
+- getDerivedStateFromProps
+- shouldComponentUpdate :컴포넌트 리렌더링 결정
+- render
+- getSnapshotBeforeUpdate :DOM 상태가 변경이 되기전의 값을 반환
+- componentDidUpdate :갱신이 일어난 직후에 호출된다. 이전의 props와 현재의 props를 비교할 수 있다
+
+## 언마운트 단계
+- componentWillUnmount :컴포넌트가 사라지기 직전에 호출
