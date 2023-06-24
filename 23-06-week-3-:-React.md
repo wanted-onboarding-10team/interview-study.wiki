@@ -6,8 +6,8 @@
 [@seo0h](https://github.com/seo0h) : [FLUX 아키택쳐](https://www.notion.so/seo0h/FLUX-f49fb77c9f794676a43ebdfdbe7055e2?pvs=4) <br/>
 [@Ryong-E](https://github.com/Ryong-E) : [memo / useMemo](https://www.notion.so/memo-useMemo-279aa7f6da66442c927ddd931bf77da0?pvs=4)<br/>
 [@shinpanda](https://github.com/shinpanda) : [React Query를 사용하실 경우, 어떤 설정을 해야 캐싱을 할 수 있나요?](https://www.notion.so/shinpanda/React-Query-9d608643456b4184a819657f0cff5c01?pvs=4)
-[@sion](https://www.notion.so/yoosion030/3e736fb1816c48d59fd65c7ede3a6445?pvs=4)
-[@Suwan](https://github.com/skdoqj) : [React의 Life Cycle API] <br/>(https://www.notion.so/React-Life-Cycle-API-663d6e80ca78430db014dd29013ff6b1?pvs=4)
+[@sion](https://www.notion.so/yoosion030/3e736fb1816c48d59fd65c7ede3a6445?pvs=4) <br/>
+[@Suwan](https://github.com/skdoqj) : [React의 Life Cycle API](https://www.notion.so/React-Life-Cycle-API-663d6e80ca78430db014dd29013ff6b1?pvs=4)
 
 ---
 
