@@ -1,3 +1,12 @@
+## 발표 내용
+
+> 스터디 날짜: 7월 7일 (금)
+
+[@suwan](https://github.com/seo0h) : [REST / RESTful API](https://seo0h.notion.site/REST-RESTful-API-91eac829dea74a32ba157adc7ba6a9d1?pvs=4) <br/>
+[@sion](https://github.com/yoosion030)  : [animation & keyframes]https://www.notion.so/yoosion030/animation-keyframes-b7367d2d30bc4e5ba213f00a2dcad760?pvs=4)
+
+---
+
 CSS에서 애니메이션을 구현하려면 animation 속성와 keyframes에 대해 알아야 합니다 
 
 여러 애니메이션을 구현하기위해 animation과 Keyframes 속성에 대해 알아보겠습니다!
