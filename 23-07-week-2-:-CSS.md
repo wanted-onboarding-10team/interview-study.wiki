@@ -3,7 +3,7 @@
 > 스터디 날짜: 7월 7일 (금)
 
 [@suwan](https://github.com/seo0h) : [REST / RESTful API](https://seo0h.notion.site/REST-RESTful-API-91eac829dea74a32ba157adc7ba6a9d1?pvs=4) <br/>
-[@sion](https://github.com/yoosion030)  : [animation & keyframes]https://www.notion.so/yoosion030/animation-keyframes-b7367d2d30bc4e5ba213f00a2dcad760?pvs=4)
+[@sion](https://github.com/yoosion030)  : [animation & keyframes](https://www.notion.so/yoosion030/animation-keyframes-b7367d2d30bc4e5ba213f00a2dcad760?pvs=4)
 
 ---
 
